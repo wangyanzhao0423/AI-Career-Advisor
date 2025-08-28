@@ -1,4 +1,4 @@
-# AI Career Advisor 🚀
+# AI Career Advisor(class project as of DEC 2024) 🚀
 
 An intelligent career guidance system that helps users discover suitable job opportunities and identify skill gaps using advanced AI and machine learning techniques.
 
